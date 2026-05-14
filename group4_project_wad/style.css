@@ -1,0 +1,83 @@
+/* style.css */
+body, html {
+    height: 100%;
+    margin: 0;
+    font-family: 'Inter', sans-serif;
+    background-color: #ffffff;
+}
+
+.login-container {
+    height: 100vh;
+}
+
+/* Left Sidebar - Centered Branding */
+.login-sidebar {
+    background: linear-gradient(135deg, #00264d 0%, #004080 100%);
+    position: relative;
+    padding: 3rem;
+}
+
+/* Right Section Layout */
+.login-form-section {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #fff;
+    padding: 2rem;
+}
+
+/* Center everything vertically in the right column */
+.content-wrapper {
+    display: flex;
+    flex-direction: column; /* Stack logo on top of form */
+    align-items: center;
+    width: 100%;
+    max-width: 350px; /* Kept narrow for the 'smaller' look */
+}
+
+.university-logo-top {
+    max-width: 220px; /* Adjusted size */
+    height: auto;
+    margin-bottom: 30px; /* Space between logo and login title */
+}
+
+.form-box {
+    width: 100%;
+}
+
+/* Form Elements */
+.form-label {
+    font-size: 0.85rem;
+    font-weight: 700;
+    margin-bottom: 5px;
+}
+
+.form-control {
+    border: 1px solid #dee2e6;
+    border-radius: 4px;
+    padding: 10px;
+    font-size: 0.9rem;
+}
+
+.btn-login {
+    background-color: #003A63;
+    color: white;
+    border: none;
+    font-weight: 700;
+    padding: 10px;
+}
+
+.btn-login:hover {
+    background-color: #00264d;
+    color: white;
+}
+
+.register-link {
+    color: #003A63;
+    text-decoration: none;
+    font-weight: 700;
+}
+
+@media (max-width: 992px) {
+    .login-sidebar { display: none; }
+}
